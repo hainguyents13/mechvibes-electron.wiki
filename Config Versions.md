@@ -53,7 +53,7 @@ In order to supply a license with your pack, you can add a `LICENSE.txt` file, a
 	"name": "CherryMX Black - ABS keycaps",
 
 	// how the key definitions are defined
-	"key_define_type": "single", // "single" or "multi"
+	"key_define_type": "single" || "multi",
 
 	// if the soundpack includes numpad definitions
 	"includes_numpad": false, // unused but required
