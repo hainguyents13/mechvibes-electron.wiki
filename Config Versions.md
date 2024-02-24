@@ -107,7 +107,7 @@ This version deprecates `includes_numpad`, `sound` and `key_defines_type`. This 
 }
 ```
 
-# Version 3 [DRAFT]
+## Version 3 [DRAFT]
 ```javascript
 {
 	"sounds": {
