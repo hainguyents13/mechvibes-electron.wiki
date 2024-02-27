@@ -1,5 +1,7 @@
 As of v2.3.5, only version 1 has been implemented. If this wiki page hasn't been updated, check release notes to see if other versions have been added.
 
+Please be sure to familiarize yourself with previous versions, and to read up on deprecations, as duplicate properties have been stripped.
+
 ## Undocumented properties and extra data in config.json
 Some properties may be present in config.json versions 1 and 2 that are not required or parsed by the application. Such as "tags", or "description". These properties, although mostly undocumented due to volatility, are reserved. Only properties defined in different versions of configs are valid, and are safe to be present in config.json
 
